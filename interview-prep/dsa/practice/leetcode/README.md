@@ -18,12 +18,14 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 
 ## Arrays & Hashing
 
-| # | Problem | Difficulty | Solution |
-|---:|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Solution](leetcode/arrays/0001-two-sum.md) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | [Solution](leetcode/arrays/0217-contains-duplicate.md) |
-| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | [Solution](leetcode/arrays/0242-valid-anagram.md) |
-| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | [Solution](leetcode/arrays/0347-top-k-frequent-elements.md) |
+|   # | Problem                                                                               | Difficulty | Solution                                                      |
+| --: | ------------------------------------------------------------------------------------- | ---------- | ------------------------------------------------------------- |
+|   1 | [Two Sum](https://leetcode.com/problems/two-sum/)                                     | Easy       | [Solution](leetcode/arrays/0001-two-sum.md)                   |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)               | Easy       | [Solution](leetcode/arrays/0217-contains-duplicate.md)        |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                         | Easy       | [Solution](leetcode/arrays/0242-valid-anagram.md)             |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)     | Medium     | [Solution](leetcode/arrays/0347-top-k-frequent-elements.md)   |
+|  49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                       | Medium     | [Solution](leetcode/arrays/0049-group-anagrams.md)            |
+| 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium     | [Solution](leetcode/arrays/0271-encode-and-decode-strings.md) |
 
 ## Approach
 

@@ -30,12 +30,12 @@ Premium note: problems marked **(P)** are paywalled on LeetCode. Check whether N
 
 - [x] 217 Contains Duplicate
 - [x] 1 Two Sum
-- [ ] 242 Valid Anagram
-- [ ] 49 Group Anagrams
-- [ ] 347 Top K Frequent Elements
+- [x] 242 Valid Anagram
+- [x] 49 Group Anagrams
+- [x] 347 Top K Frequent Elements
 - [ ] 238 Product of Array Except Self
 - [ ] 128 Longest Consecutive Sequence
-- [ ] 271 Encode and Decode Strings (P)
+- [x] 271 Encode and Decode Strings (P)
 - [ ] JS: closures + `debounce`
 - [ ] Re-solve the ones you struggled with
 
