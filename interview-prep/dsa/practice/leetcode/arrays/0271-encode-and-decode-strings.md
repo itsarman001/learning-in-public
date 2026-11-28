@@ -32,21 +32,21 @@ The encoded string must be reversible, meaning decoding it should return the ori
 
 **Example 1:**
 
-```
+```css
 Input: ["Hello", "World"]
 Output: ["Hello", "World"]
 ```
 
 **Example 2:**
 
-```
+```css
 Input: [""]
 Output: [""]
 ```
 
 **Example 3:**
 
-```
+```css
 Input: ["", "hello", ""]
 Output: ["", "hello", ""]
 ```
@@ -83,7 +83,7 @@ The delimiter is generated using `String.fromCharCode(257)`.
 
 ## Solution
 
-```
+```js
 /**
  * @param {string[]} strs
  * @returns {string}

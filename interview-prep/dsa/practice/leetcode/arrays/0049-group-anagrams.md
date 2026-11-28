@@ -27,7 +27,7 @@ An anagram is a word formed by rearranging the letters of another word, using al
 
 **Example 1:**
 
-```
+```css
 Input: strs = ["eat", "tea", "tan", "ate", "nat", "bat"]
 
 Output: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
@@ -35,7 +35,7 @@ Output: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
 
 **Example 2:**
 
-```
+```css
 Input: strs = [""]
 
 Output: [[""]]
@@ -43,7 +43,7 @@ Output: [[""]]
 
 **Example 3:**
 
-```
+```css
 Input: strs = ["a"]
 
 Output: [["a"]]
@@ -57,7 +57,7 @@ The key insight is that anagrams produce the same string when their characters a
 
 For example:
 
-```
+```css
 "eat" -> "aet"
 "tea" -> "aet"
 "ate" -> "aet"
@@ -84,7 +84,7 @@ Since all three strings produce the same sorted key, they belong to the same gro
 
 ## Solution
 
-```
+```js
 /**
  * @param {string[]} strs
  * @return {string[][]}
