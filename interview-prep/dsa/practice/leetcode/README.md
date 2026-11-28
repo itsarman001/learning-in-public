@@ -26,6 +26,7 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)     | Medium     | [Solution](leetcode/arrays/0347-top-k-frequent-elements.md)   |
 |  49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                       | Medium     | [Solution](leetcode/arrays/0049-group-anagrams.md)            |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium     | [Solution](leetcode/arrays/0271-encode-and-decode-strings.md) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | [Solution](leetcode/arrays/0238-product-of-array-except-self.md) |
 
 ## Approach
 
