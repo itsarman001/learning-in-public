@@ -25,14 +25,14 @@ An anagram is a word or phrase formed by rearranging the letters of another word
 
 **Example 1:**
 
-```
+```css
 Input: s = "anagram", t = "nagaram"
 Output: true
 ```
 
 **Example 2:**
 
-```
+```css
 Input: s = "rat", t = "car"
 Output: false
 ```

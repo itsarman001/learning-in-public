@@ -33,8 +33,8 @@ Premium note: problems marked **(P)** are paywalled on LeetCode. Check whether N
 - [x] 242 Valid Anagram
 - [x] 49 Group Anagrams
 - [x] 347 Top K Frequent Elements
-- [ ] 238 Product of Array Except Self
-- [ ] 128 Longest Consecutive Sequence
+- [x] 238 Product of Array Except Self
+- [x] 128 Longest Consecutive Sequence
 - [x] 271 Encode and Decode Strings (P)
 - [ ] JS: closures + `debounce`
 - [ ] Re-solve the ones you struggled with
