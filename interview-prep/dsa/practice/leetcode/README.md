@@ -35,6 +35,7 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 |   #  | Problem                                                             | Difficulty | Solution                                                         |
 | ---: | ------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------- |
 | 125  | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy       | [Solution](leetcode/two-pointers/0125-valid-palindrome.md)       |
+| 167  | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [Solution](leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) |
 
 ## Approach
 
