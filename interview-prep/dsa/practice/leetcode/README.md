@@ -30,6 +30,12 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium     | [Solution](leetcode/arrays/0128-longest-consecutive-sequence.md) |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                 | Medium     | [Solution](leetcode/arrays/0036-valid-sudoku.md)                 |
 
+## Two Pointers
+
+|   #  | Problem                                                             | Difficulty | Solution                                                         |
+| ---: | ------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------- |
+| 125  | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy       | [Solution](leetcode/two-pointers/0125-valid-palindrome.md)       |
+
 ## Approach
 
 For each problem, I aim to document:
