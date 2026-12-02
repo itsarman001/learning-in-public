@@ -11,10 +11,10 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 
 ## Binary Search
 
-| # | Problem | Difficulty | Solution |
-|---:|---|---|---|
-| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | [Solution](leetcode/binary-search/0704-binary-search.md) |
-| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Solution](leetcode/binary-search/0035-search-insert-position.md) |
+|    # | Problem                                                                         | Difficulty | Solution                                                          |
+| ---: | ------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------------------- |
+| 0704 | [Binary Search](https://leetcode.com/problems/binary-search/)                   | Easy       | [Solution](leetcode/binary-search/0704-binary-search.md)          |
+| 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy       | [Solution](leetcode/binary-search/0035-search-insert-position.md) |
 
 ## Arrays & Hashing
 
@@ -32,10 +32,11 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 
 ## Two Pointers
 
-|   #  | Problem                                                             | Difficulty | Solution                                                         |
-| ---: | ------------------------------------------------------------------- | ---------- | ---------------------------------------------------------------- |
-| 125  | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy       | [Solution](leetcode/two-pointers/0125-valid-palindrome.md)       |
-| 167  | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | [Solution](leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) |
+|    # | Problem                                                                                               | Difficulty | Solution                                                                   |
+| ---: | ----------------------------------------------------------------------------------------------------- | ---------- | -------------------------------------------------------------------------- |
+| 0125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                                   | Easy       | [Solution](leetcode/two-pointers/0125-valid-palindrome.md)                 |
+| 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium     | [Solution](leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) |
+| 0015 | [3Sum](https://leetcode.com/problems/3sum/)                                                           | Medium     | [Solution](leetcode/two-pointers/0015-3sum.md)                             |
 
 ## Approach
 
