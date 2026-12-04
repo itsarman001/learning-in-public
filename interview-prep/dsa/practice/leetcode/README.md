@@ -38,6 +38,7 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium     | [Solution](leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/)                                                           | Medium     | [Solution](leetcode/two-pointers/0015-3sum.md)                             |
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)                 | Medium     | [Solution](leetcode/two-pointers/0011-container-with-most-water.md)        |
+| 0042 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Solution](leetcode/two-pointers/0042-trapping-rain-water.md) |
 
 ## Approach
 
