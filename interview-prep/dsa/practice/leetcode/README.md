@@ -32,6 +32,12 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)                 | Medium     | [Solution](./two-pointers/0011-container-with-most-water.md)        |
 | 0042 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)                             | Hard       | [Solution](./two-pointers/0042-trapping-rain-water.md)              |
 
+## Sliding Window
+
+| #   | Problem                                                                                           | Difficulty | Solution                                                                    |
+| --- | ------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------------------------------- |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy       | [Solution](leetcode/sliding-window/0121-best-time-to-buy-and-sell-stock.md) |
+
 ## Binary Search
 
 | #    | Problem                                                                         | Difficulty | Solution                                                   |
