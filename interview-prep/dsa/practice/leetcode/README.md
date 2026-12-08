@@ -10,17 +10,17 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 
 ## Arrays & Hashing
 
-| #    | Problem                                                                                     | Difficulty | Solution                                                  |
-| ---- | ------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------------- |
-| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)                     | Easy       | [Solution](./arrays/0217-contains-duplicate.md)           |
-| 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                               | Easy       | [Solution](./arrays/0242-valid-anagram.md)                |
-| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/)                                           | Easy       | [Solution](./arrays/0001-two-sum.md)                      |
-| 0049 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                             | Medium     | [Solution](./arrays/0049-group-anagrams.md)               |
-| 0347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)           | Medium     | [Solution](./arrays/0347-top-k-frequent-elements.md)      |
-| 0271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)       | Medium     | [Solution](./arrays/0271-encode-and-decode-strings.md)    |
-| 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium     | [Solution](./arrays/0238-product-of-array-except-self.md) |
-| 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                 | Medium     | [Solution](./arrays/0036-valid-sudoku.md)                 |
-| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium     | [Solution](./arrays/0128-longest-consecutive-sequence.md) |
+| #    | Problem                                                                                     | Difficulty | Solution                                                              |
+| ---- | ------------------------------------------------------------------------------------------- | ---------- | --------------------------------------------------------------------- |
+| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)                     | Easy       | [Solution](./arrays-and-hashing/0217-contains-duplicate.md)           |
+| 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                               | Easy       | [Solution](./arrays-and-hashing/0242-valid-anagram.md)                |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/)                                           | Easy       | [Solution](./arrays-and-hashing/0001-two-sum.md)                      |
+| 0049 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                             | Medium     | [Solution](./arrays-and-hashing/0049-group-anagrams.md)               |
+| 0347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)           | Medium     | [Solution](./arrays-and-hashing/0347-top-k-frequent-elements.md)      |
+| 0271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)       | Medium     | [Solution](./arrays-and-hashing/0271-encode-and-decode-strings.md)    |
+| 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium     | [Solution](./arrays-and-hashing/0238-product-of-array-except-self.md) |
+| 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                 | Medium     | [Solution](./arrays-and-hashing/0036-valid-sudoku.md)                 |
+| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium     | [Solution](./arrays-and-hashing/0128-longest-consecutive-sequence.md) |
 
 ## Two Pointers
 
