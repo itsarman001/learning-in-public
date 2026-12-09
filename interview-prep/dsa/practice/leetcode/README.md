@@ -38,6 +38,7 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | ---- | ------------------------------------------------------------------------------------------------------------------------------- | ---------- | ----------------------------------------------------------------------------------- |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)                               | Easy       | [Solution](./sliding-window/0121-best-time-to-buy-and-sell-stock.md)                |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium     | [Solution](./sliding-window/0003-longest-substring-without-repeating-characters.md) |
+| 0424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)               | Medium     | [Solution](./sliding-window/0424-longest-repeating-character-replacement.md)        |
 
 ## Binary Search
 
