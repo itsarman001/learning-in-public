@@ -47,6 +47,7 @@ A collection of Data Structures and Algorithms problems I've solved while streng
 | ---- | ------------------------------------------------------------------------------- | ---------- | ---------------------------------------------------------- |
 | 0704 | [Binary Search](https://leetcode.com/problems/binary-search/)                   | Easy       | [Solution](./binary-search/0704-binary-search.md)          |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy       | [Solution](./binary-search/0035-search-insert-position.md) |
+| 74   | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)         | Medium     | [Solution](./binary-search/0074-search-a-2d-matrix.md)     |
 | 875  | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)       | Medium     | [Solution](./binary-search/0875-koko-eating-bananas.md)    |
 
 ## Approach
